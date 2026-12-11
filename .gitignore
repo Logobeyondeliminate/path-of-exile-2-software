@@ -1,0 +1,7 @@
+# d6ty-17427a
+Thumbs.db
+*.tsbuildinfo
+node_modules/
+.bundle/
+target/
+# zmjj-bc45
