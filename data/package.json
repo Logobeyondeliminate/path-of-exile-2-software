@@ -1,0 +1,15 @@
+{
+  "build": "d6ty-17427a",
+  "stack": [
+    "ruby",
+    "rust",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 426,
+  "rev": "qmtd-9baa"
+}
