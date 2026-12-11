@@ -1,0 +1,5 @@
+# path-of-exile-2-software gems (build d6ty-17427a)
+source "https://rubygems.org"
+
+gem "rake"
+# g2ye-a845
